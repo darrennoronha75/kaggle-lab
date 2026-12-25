@@ -1,0 +1,13 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/titanic-first-lab",
+  "title": "Titanic first lab",
+  "code_file": "titanic.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["titanic"],
+  "kernel_sources": []
+}
